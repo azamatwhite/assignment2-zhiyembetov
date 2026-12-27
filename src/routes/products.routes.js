@@ -1,8 +1,8 @@
 const express = require('express');
-const controller = require('../../../../Downloads/assignment2-zhiyembetov/src/controllers/products.controller');
-const { validateProduct } = require('../../../../Downloads/assignment2-zhiyembetov/src/models/products.model');
-const validate = require('../../../../Downloads/assignment2-zhiyembetov/src/middleware/validate');
-const methodNotAllowed = require('../../../../Downloads/assignment2-zhiyembetov/src/middleware/methodNotAllowed');
+const controller = require('../controllers/products.controller');
+const { validateProduct } = require('../models/products.model');
+const validate = require('../middleware/validate');
+const methodNotAllowed = require('../middleware/methodNotAllowed');
 
 const router = express.Router();
 const checkProduct = validate(validateProduct);
