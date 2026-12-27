@@ -1,0 +1,47 @@
+[
+  {
+    "id": "prod-001",
+    "name": "Soundcore Q20i",
+    "category": "Audio",
+    "price": 400,
+    "inStock": true,
+    "createdAt": "2026-10-15T09:30:00Z",
+    "updatedAt": "2026-12-22T09:46:11.483Z"
+  },
+  {
+    "id": "prod-002",
+    "name": "Keychron K2 Version 2 Mechanical Keyboard",
+    "category": "Peripherals",
+    "price": 79,
+    "inStock": true,
+    "createdAt": "2026-11-02T11:15:00Z",
+    "updatedAt": "2026-11-02T11:15:00Z"
+  },
+  {
+    "id": "prod-003",
+    "name": "LG UltraGear 27GN800-B 27-Inch QHD Monitor",
+    "category": "Monitors",
+    "price": 299.99,
+    "inStock": false,
+    "createdAt": "2026-09-20T08:00:00Z",
+    "updatedAt": "2026-12-10T18:45:00Z"
+  },
+  {
+    "id": "prod-004",
+    "name": "Garmin Forerunner 265 GPS Running Smartwatch",
+    "category": "Wearables",
+    "price": 449.99,
+    "inStock": true,
+    "createdAt": "2026-11-18T13:10:00Z",
+    "updatedAt": "2026-11-25T10:05:00Z"
+  },
+  {
+    "id": "prod-005",
+    "name": "Samsung T7 Portable SSD 1TB",
+    "category": "Storage",
+    "price": 109.99,
+    "inStock": true,
+    "createdAt": "2026-12-05T16:40:00Z",
+    "updatedAt": "2026-12-05T16:40:00Z"
+  }
+]
